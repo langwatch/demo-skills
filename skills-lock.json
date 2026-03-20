@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "evaluations": {
+      "source": "langwatch/skills",
+      "sourceType": "github",
+      "computedHash": "170c4e9980edbd02b1b38a45531d006bdc6e091b83df8d15d2185d7ab25150b0"
+    },
+    "prompts": {
+      "source": "langwatch/skills",
+      "sourceType": "github",
+      "computedHash": "d1adb89b82613944b630b10feb38696b3324ee95398d49c2ee39434cccb50e57"
+    },
+    "scenarios": {
+      "source": "langwatch/skills",
+      "sourceType": "github",
+      "computedHash": "b3afbe5c17a0d2797ada81ced6c33b055dd3163ae5f4f52e144254005cbc1fbe"
+    }
+  }
+}

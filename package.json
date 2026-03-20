@@ -1,0 +1,29 @@
+{
+  "name": "demo-skills",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "experiment": "tsx src/experiment.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.41",
+    "@langwatch/scenario": "^0.4.8",
+    "@mastra/core": "latest",
+    "@mastra/libsql": "^1.7.1",
+    "@mastra/loggers": "^1.0.3",
+    "@mastra/observability": "^1.5.0",
+    "@mastra/otel-exporter": "^1.0.7",
+    "@opentelemetry/sdk-node": "^0.213.0",
+    "langwatch": "^0.19.0",
+    "vitest": "^4.1.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

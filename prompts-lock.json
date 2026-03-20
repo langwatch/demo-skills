@@ -1,0 +1,10 @@
+{
+  "lockfileVersion": 1,
+  "prompts": {
+    "weather-agent": {
+      "version": 2,
+      "versionId": "yhj_XWEeKsiv29giCsmiC",
+      "materialized": "prompts/.materialized/weather-agent.prompt.yaml"
+    }
+  }
+}
